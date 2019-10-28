@@ -25,9 +25,9 @@
 
 ## Dependencies:
 
-`import pandas as pd
-import numpy as np
-import folium`
+`import pandas as pd`
+`import numpy as np`
+`import folium`
 
 `from statistics import mean
 from IPython.display import Markdown
