@@ -21,3 +21,5 @@
 `sudo apt-get install gdebi-core`
 
 `sudo gdebi bcompare-4.3.1.24438_amd64.deb`
+
+
