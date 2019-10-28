@@ -1,4 +1,5 @@
 ## Attributes:
+
 **url:** CSV local file path or url
 
 **df_data:** pandas dataframe with csv content
@@ -39,18 +40,3 @@
 
 `from opencage.geocoder import OpenCageGeocode`
 
-
-
-
-TAXONOMY_COLUMNS = ['Filo', 'Classe', 'Ordem', 'Familia', 'Genero', 'Especie']
-LOCATION_COORDINATES = ['Pais', 'Estado/Provincia', 'Municipio', 'Latitude', 'Longitude']
-
-key = '<your-opencagegeocode-key>'
-geocoder = OpenCageGeocode(key)
-
-from importlib import reload
-import RUBIA; reload(RUBIA)
-
-LOCATION_SAMPLING = 10 # number of locations to check and plot in the map
-
-url = "<your-csv-file-path>"
