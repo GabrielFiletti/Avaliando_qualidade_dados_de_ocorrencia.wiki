@@ -22,3 +22,26 @@
 **df_location_sample:** randomly sampled dataset from df_filtered
 
 **observations_map:** folium map object with position of each observation in the sampled dataset
+
+## Dependencies:
+
+`import pandas as pd
+import numpy as np
+import folium`
+
+`from statistics import mean
+from IPython.display import Markdown
+from opencage.geocoder import OpenCageGeocode`
+
+TAXONOMY_COLUMNS = ['Filo', 'Classe', 'Ordem', 'Familia', 'Genero', 'Especie']
+LOCATION_COORDINATES = ['Pais', 'Estado/Provincia', 'Municipio', 'Latitude', 'Longitude']
+
+key = '<your-opencagegeocode-key>'
+geocoder = OpenCageGeocode(key)
+
+from importlib import reload
+import RUBIA; reload(RUBIA)
+
+LOCATION_SAMPLING = 10 # number of locations to check and plot in the map
+
+url = "<your-csv-file-path>"
