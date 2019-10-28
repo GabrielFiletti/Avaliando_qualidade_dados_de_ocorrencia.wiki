@@ -13,7 +13,6 @@
 ## Atributes:
 
 **url:** CSV local file path or url
-
 **df_data:** pandas dataframe with csv content
 
 **data_info:** shape of raw data
