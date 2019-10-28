@@ -25,13 +25,22 @@
 
 ## Dependencies:
 
+### Imports:
+
 `import pandas as pd`
+
 `import numpy as np`
+
 `import folium`
 
-`from statistics import mean
-from IPython.display import Markdown
-from opencage.geocoder import OpenCageGeocode`
+`from statistics import mean`
+
+`from IPython.display import Markdown`
+
+`from opencage.geocoder import OpenCageGeocode`
+
+
+
 
 TAXONOMY_COLUMNS = ['Filo', 'Classe', 'Ordem', 'Familia', 'Genero', 'Especie']
 LOCATION_COORDINATES = ['Pais', 'Estado/Provincia', 'Municipio', 'Latitude', 'Longitude']
