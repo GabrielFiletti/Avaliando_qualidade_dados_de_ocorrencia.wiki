@@ -1,6 +1,12 @@
 ## Attributes:
 
-**url:** CSV local file path or url
+**url:** archive location
+
+**key:** geocode key
+
+**taxonomy_columns:** filter to taxonomy level
+
+**location_columns:** filter to location
 
 **df_data:** pandas dataframe with csv content
 
@@ -32,11 +38,48 @@
 
 `import numpy as np`
 
+`import textdistance`
+
 `import folium`
 
-`from statistics import mean`
+`import string`
 
-`from IPython.display import Markdown`
+`import os`
+
+`import re`
+
+`from statistics import mean `
 
 `from opencage.geocoder import OpenCageGeocode`
+
+`from unidecode import unidecode`
+
+### Functions
+
+`__init__`: Constructor method
+
+`getColumns`: Function to get dataframe columns name
+
+`checkEmpty`: Function to check empty or "Sem Informação"
+
+`getLastFilled`: Function to search for last filled column
+
+`addTaxonomicLevel`:
+
+`extractTaxonomy`:
+
+`filterFields`:
+
+`parseFloat`: Function that implements a parseFloat function
+
+`removeStopWords`: Function that removes stop words
+
+`removeNonAscii`: Function that removes non ASCII character 
+
+`reverseGeocode`: Fuction to get address informations by latitude and longitude
+
+`setMapZoom`: Function to set map zoom by latitude and longitude
+
+`checkCoordinates`:
+
 
