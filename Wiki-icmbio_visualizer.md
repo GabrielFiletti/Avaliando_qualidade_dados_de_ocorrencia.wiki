@@ -6,15 +6,24 @@
 
 ### Imports:
 
-`import streamlit as st`
-
-`import icmbio_search as bio`
-
 `import pandas as pd`
 
 `import numpy as np`
 
-`from IPython.display import Markdown, display`
+`import textdistance`
+
+`import folium`
+
+`import string`
+
+`import os`
+
+`import re`
+
+from statistics import mean 
+from opencage.geocoder import OpenCageGeocode
+from unidecode import unidecode
+
 
 ### Required files:
 
@@ -30,10 +39,10 @@
 
 ### Program Definitions
 
-* `TAXONOMY_COLUMNS = ['Filo', 'Classe', 'Ordem', 'Familia', 'Genero', 'Especie']`
+* `taxonomy_columns #filter to taxonomy level`
 
-* `LOCATION_COLUMNS = ['Pais', 'Estado/Provincia', 'Municipio', 'Latitude', 'Longitude']`
+* `location_columns #filter to location`
 
-* `FILTER_FIELDS = ['Municipio','Filo']`
+* `key #geocode key`
 
-* `FILTER_VALUES = [['Nova Friburgo','Niquelândia','Vitoria','Natal'],['Mollusca','Magnoliophyta']]`
+* `url #archive location`
