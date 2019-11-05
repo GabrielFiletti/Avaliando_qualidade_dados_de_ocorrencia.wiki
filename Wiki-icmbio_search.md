@@ -78,6 +78,6 @@
 
 `setMapZoom`: Function to sets map zoom by latitude and longitude
 
-`checkCoordinates`:
+`checkCoordinates`: Function that checks if latitude and longitude are correct or not
 
 
