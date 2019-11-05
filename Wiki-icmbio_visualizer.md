@@ -1,8 +1,8 @@
 # Attributes:
 
-* `key #geocode key`
+* `key`: geocode key
 
-* `url #archive location`
+* `url`: archive location
 
 * `biodiversity = bio.getBiodiversity`: class from icmbio_search
 
