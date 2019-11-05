@@ -1,4 +1,4 @@
-# Attributes:
+### Attributes:
 
 * `key`: geocode key
 
@@ -17,7 +17,7 @@
 * `biodiversity.df_location_sample`: show map with sampled observations
 
 
-# Dependencies:
+### Dependencies:
 
 ### Imports:
 
