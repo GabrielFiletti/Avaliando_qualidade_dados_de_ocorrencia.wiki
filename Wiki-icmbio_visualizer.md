@@ -51,6 +51,21 @@
 
 * LOCATION_COLUMNS: List with Locations columns to analyse
 
+#### Sample of program required files
+
+FILES = ["PortalBio 00043.csv",
+        "PortalBio 00002.csv",
+        "PortalBio 00043.csv",
+        "PortalBio 00555.csv",
+        "PortalBio 03912.csv",
+        "PortalBio 58411.csv"]
+
+TAXONOMY_COLUMNS = ['Filo', 'Classe', 'Ordem', 'Familia', 'Genero', 'Especie']
+
+
+LOCATION_COLUMNS = ['Pais', 'Estado/Provincia', 'Municipio', 'Localidade', 'Latitude', 'Longitude']
+
+
 
 
 
