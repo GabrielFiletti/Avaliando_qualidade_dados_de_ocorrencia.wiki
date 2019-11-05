@@ -26,9 +26,11 @@
 
 **filtered_info:** shape of filtered dataset
 
-**df_location_sample:** randomly sampled dataset from df_filtered
+**geo:** geocode reverse address information 
 
-**observations_map:** folium map object with position of each observation in the sampled dataset
+**df_location_sample:** sampled dataset from df_filtered
+
+**stopwords:** variable that contains stopwords.txt content
 
 ## Dependencies:
 
@@ -64,11 +66,13 @@
 
 `getLastFilled`: Function to search for last filled column
 
-`addTaxonomicLevel`:
+`addTaxonomicLevel`: Function that returns the sum of the missing values by columns
 
-`extractTaxonomy`:
+`extractTaxonomy`: Functin that gets a copy of df_data columns
 
-`filterFields`:
+`filterFields`: Function that search for species in df_data
+
+`getTaxonomy`:Function that gets the name of columns from TAXONOMY_COLUMNS
 
 `parseFloat`: Function that implements a parseFloat function
 
@@ -76,9 +80,9 @@
 
 `removeNonAscii`: Function that removes non ASCII character 
 
-`reverseGeocode`: Fuction to get address informations by latitude and longitude
+`reverseGeocode`: Fuction to gets address informations by latitude and longitude
 
-`setMapZoom`: Function to set map zoom by latitude and longitude
+`setMapZoom`: Function to sets map zoom by latitude and longitude
 
 `checkCoordinates`:
 
