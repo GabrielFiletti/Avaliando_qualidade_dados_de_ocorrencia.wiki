@@ -10,21 +10,15 @@
 
 **df_data:** pandas dataframe with csv content
 
-**data_info:** shape of raw data
-
 **df_columns:** columns of df_data
 
 **df_dataNAN:** pandas dataframe of 0/1's being 1 for missing data in df_data
-
-**df_data_missing:** summary of df_dataNAN in % of missing data
 
 **df_taxonomy_info:** summary of observations by available taxonomic level
 
 **df_taxonomy:** pandas subset of df_data containing only taxonomic info
 
 **df_filtered:** copy of pandas filtered by the method filterFields
-
-**filtered_info:** shape of filtered dataset
 
 **geo:** geocode reverse address information 
 
