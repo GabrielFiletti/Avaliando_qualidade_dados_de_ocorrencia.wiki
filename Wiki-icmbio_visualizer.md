@@ -1,29 +1,39 @@
 # Attributes:
 
+* `key #geocode key`
+
+* `url #archive location`
+
+* `biodiversity = bio.getBiodiversity`: class from icmbio_search
+
+* `biodiversity.checkEmpty()`: missing data analysis
+
+* `biodiversity.getTaxonomy()`: run taxonomic analysis
+
+* `biodiversity.getTaxonomy()`: gets taxonomy level from FILTER_VALUES
+
+* `biodiversity.checkCoordinates`: check if latitude and longitude are correct or not
+
+* `biodiversity.df_location_sample`: show map with sampled observations
 
 
 # Dependencies:
 
 ### Imports:
 
+`import package.icmbio_search as bio`
+
+`import streamlit as st`
+
 `import pandas as pd`
 
-`import numpy as np`
+`import numpy as np `
 
 `import textdistance`
 
-`import folium`
-
-`import string`
+`import math `
 
 `import os`
-
-`import re`
-
-from statistics import mean 
-from opencage.geocoder import OpenCageGeocode
-from unidecode import unidecode
-
 
 ### Required files:
 
@@ -37,12 +47,10 @@ from unidecode import unidecode
 
 * PortalBio 58411.csv
 
-### Program Definitions
+* TAXONOMY_COLUMNS: List with taxonomy  columns to analyse
 
-* `taxonomy_columns #filter to taxonomy level`
+* LOCATION_COLUMNS: List with Locations columns to analyse
 
-* `location_columns #filter to location`
 
-* `key #geocode key`
 
-* `url #archive location`
+
